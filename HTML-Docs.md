@@ -1,6 +1,12 @@
 
 #HTML
 
+###Toggle
+Toggle a specified element when clicked.
+
+    <div data-toggle="#toggle-me">I'm a button </div>
+    <div id="toggle-me">I will be toggled on and off.</div>
+
 
 ###Quick Forms
 Make any element link to something.
