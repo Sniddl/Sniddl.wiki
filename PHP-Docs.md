@@ -11,5 +11,5 @@ Post::create([
 Then do something similar for dropping the post.
 ```
 $post = Post::first();
-Post::drop($post);
+$post::drop();
 ```
