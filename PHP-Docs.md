@@ -11,5 +11,12 @@ Post::create([
 Then do something similar for dropping the post.
 ```
 $post = Post::first();
-$post::drop();
+$post->drop();
+```
+
+
+The User class works the same way.
+```
+$user = User::first();
+$user->drop();
 ```
